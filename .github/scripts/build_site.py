@@ -132,7 +132,7 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
         background-color: #d1d9e0;
         border: 0;
       }}
-    </style>
+    </style>{head}
   </head>
   <body>
     <div class="container-lg px-3 my-5 markdown-body">
@@ -141,6 +141,10 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
   </body>
 </html>
 """
+
+
+# Animated background, only on the current edition (not the archives).
+HYDRA_BACKGROUND = '\n    <script src="slides/hydra-bg.js" defer></script>'
 
 
 def parse_branches(raw: str) -> list[str]:
@@ -154,10 +158,10 @@ def extract_title(md_text: str, default: str = "CART398-LC") -> str:
     return match.group(1).strip()
 
 
-def render_markdown_page(md_text: str) -> str:
+def render_markdown_page(md_text: str, head: str = "") -> str:
     title = html.escape(extract_title(md_text))
     body = markdown.markdown(md_text, extensions=["extra", "sane_lists"])
-    return PAGE_TEMPLATE.format(title=title, body=body)
+    return PAGE_TEMPLATE.format(title=title, body=body, head=head)
 
 
 def resolve_git_ref(branch: str) -> str:
@@ -208,7 +212,7 @@ def build_site(output_dir: Path, archives: list[str]) -> None:
     shutil.copytree(Path("slides"), output_dir / "slides")
     root_readme = Path("README.md").read_text(encoding="utf-8")
     (output_dir / "index.html").write_text(
-        render_markdown_page(root_readme),
+        render_markdown_page(root_readme, head=HYDRA_BACKGROUND),
         encoding="utf-8",
     )
     built = ["/"]
