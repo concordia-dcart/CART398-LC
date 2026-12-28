@@ -16,6 +16,20 @@ Website for CART398 — Live Coding.
 
 ## Resources
 - [Course outline](https://drive.google.com/file/d/1tiYsScP6Q3gqdPp19L8dVoL3rqPOt92G/view?usp=sharing)
+- [Course site](https://concordia-dcart.github.io/CART398-LC/)
+- [One Patch a Day (OPaD) template repo](https://github.com/concordia-dcart/CART398-LC-OPaD)
+- [Strudel sound repository template](https://github.com/concordia-dcart/sound-repository)
+
+### REPLs
+- [Strudel REPL](https://strudel.cc/) — browser-based live coding environment for sound and music ([Documentation](https://strudel.cc/workshop/getting-started/))
+- [Hydra REPL](https://hydra.ojack.xyz/) — browser-based live coding video synth ([Documentation](https://hydra.ojack.xyz/docs/))
+- [Flok](https://flok.plasm.studio/) — collaborative browser-based live coding REPL (Strudel, Hydra, and more)
+
+### Live Coding Community & Reading
+- [TOPLAP](https://toplap.org/) — the home of live coding ([TOPLAP Montréal](https://montreal.toplap.org/))
+- [_Live Coding: A User's Manual_](https://livecodingbook.toplap.org/) — Blackwell et al. (MIT Press, open access)
+- [Awesome Live Coding](https://github.com/toplap/awesome-livecoding) — curated directory of live coding languages, tools, and resources
+- [LAÇO Knowledge Garden](https://uandhafb.github.io/code-to-share-knowledge-garden/) — Strudel and Hydra notes, examples, and links from the LAÇO meetups
 
 ## Special Events
 
